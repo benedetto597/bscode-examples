@@ -13,6 +13,7 @@ Open a folder (`<year>/<slug>`) and run the command in its README.
 
 | Year | Example | Title |
 | --- | --- | --- |
+| 2026 | [bogosort-demo](2026/bogosort-demo) | Bogosort demo |
 | 2026 | [como-funciona-un-programa](2026/como-funciona-un-programa) | How a program runs |
 | 2026 | [coding-agent-prove-loop](2026/coding-agent-prove-loop) | Coding agent prove loop |
 | 2026 | [two-pointers](2026/two-pointers) | Two pointers |
