@@ -13,6 +13,7 @@ Open a folder (`<year>/<slug>`) and run the command in its README.
 
 | Year | Example | Title |
 | --- | --- | --- |
+| 2026 | [como-funciona-claude-siguiente-token](2026/como-funciona-claude-siguiente-token) | How does Claude work? Next-token prediction in miniature |
 | 2026 | [bubble-sort-explicado](2026/bubble-sort-explicado) | Bubble sort |
 | 2026 | [bogosort-demo](2026/bogosort-demo) | Bogosort demo |
 | 2026 | [como-funciona-un-programa](2026/como-funciona-un-programa) | How a program runs |
