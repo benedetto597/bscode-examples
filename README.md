@@ -13,6 +13,7 @@ Open a folder (`<year>/<slug>`) and run the command in its README.
 
 | Year | Example | Title |
 | --- | --- | --- |
+| 2026 | [tipos-estaticos-ty-python](2026/tipos-estaticos-ty-python) | Static types in Python with ty |
 | 2026 | [ray-tracing-dlss-upscale](2026/ray-tracing-dlss-upscale) | Ray tracing to DLSS: render less, upscale |
 | 2026 | [mini-modelo-de-lenguaje](2026/mini-modelo-de-lenguaje) | Mini language model |
 | 2026 | [bubble-sort-visualized](2026/bubble-sort-visualized) | Bubble sort |
