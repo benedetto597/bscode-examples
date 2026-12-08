@@ -13,6 +13,7 @@ Open a folder (`<year>/<slug>`) and run the command in its README.
 
 | Year | Example | Title |
 | --- | --- | --- |
+| 2026 | [mini-modelo-de-lenguaje](2026/mini-modelo-de-lenguaje) | Mini language model |
 | 2026 | [bubble-sort-visualized](2026/bubble-sort-visualized) | Bubble sort |
 | 2026 | [como-funciona-claude-siguiente-token](2026/como-funciona-claude-siguiente-token) | How does Claude work? Next-token prediction in miniature |
 | 2026 | [bubble-sort-explicado](2026/bubble-sort-explicado) | Bubble sort |
