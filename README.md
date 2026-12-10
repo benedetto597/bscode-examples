@@ -13,6 +13,7 @@ Open a folder (`<year>/<slug>`) and run the command in its README.
 
 | Year | Example | Title |
 | --- | --- | --- |
+| 2026 | [gpu-paralelismo-pixeles](2026/gpu-paralelismo-pixeles) | GPU parallelism with pixels |
 | 2026 | [find-maximum-algorithm](2026/find-maximum-algorithm) | Find the maximum |
 | 2026 | [tipos-estaticos-ty-python](2026/tipos-estaticos-ty-python) | Static types in Python with ty |
 | 2026 | [ray-tracing-dlss-upscale](2026/ray-tracing-dlss-upscale) | Ray tracing to DLSS: render less, upscale |
