@@ -13,6 +13,7 @@ Open a folder (`<year>/<slug>`) and run the command in its README.
 
 | Year | Example | Title |
 | --- | --- | --- |
+| 2026 | [rag-vs-graphrag](2026/rag-vs-graphrag) | RAG vs GraphRAG in miniature |
 | 2026 | [como-funciona-la-ia](2026/como-funciona-la-ia) | How AI works, in miniature |
 | 2026 | [skill-vs-agente](2026/skill-vs-agente) | skill-vs-agente |
 | 2026 | [gpu-paralelismo-pixeles](2026/gpu-paralelismo-pixeles) | GPU parallelism with pixels |
