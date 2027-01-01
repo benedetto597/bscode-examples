@@ -13,6 +13,7 @@ Open a folder (`<year>/<slug>`) and run the command in its README.
 
 | Year | Example | Title |
 | --- | --- | --- |
+| 2027 | [arduino-setup-loop](2027/arduino-setup-loop) | Arduino setup and loop, simulated in Python |
 | 2026 | [ia-gratis-local](2026/ia-gratis-local) | Free AI runs locally |
 | 2026 | [rag-vs-graphrag](2026/rag-vs-graphrag) | RAG vs GraphRAG in miniature |
 | 2026 | [como-funciona-la-ia](2026/como-funciona-la-ia) | How AI works, in miniature |
