@@ -13,6 +13,7 @@ Open a folder (`<year>/<slug>`) and run the command in its README.
 
 | Year | Example | Title |
 | --- | --- | --- |
+| 2027 | [hp-zgx-nano-memory-fit](2027/hp-zgx-nano-memory-fit) | HP ZGX Nano: does my model fit? |
 | 2027 | [arduino-setup-loop](2027/arduino-setup-loop) | Arduino setup and loop, simulated in Python |
 | 2026 | [ia-gratis-local](2026/ia-gratis-local) | Free AI runs locally |
 | 2026 | [rag-vs-graphrag](2026/rag-vs-graphrag) | RAG vs GraphRAG in miniature |
