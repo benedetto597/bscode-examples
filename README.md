@@ -13,6 +13,7 @@ Open a folder (`<year>/<slug>`) and run the command in its README.
 
 | Year | Example | Title |
 | --- | --- | --- |
+| 2027 | [agent-skills-una-linea](2027/agent-skills-una-linea) | Agent Skills: one line decides |
 | 2027 | [hp-zgx-nano-memory-fit](2027/hp-zgx-nano-memory-fit) | HP ZGX Nano: does my model fit? |
 | 2027 | [arduino-setup-loop](2027/arduino-setup-loop) | Arduino setup and loop, simulated in Python |
 | 2026 | [ia-gratis-local](2026/ia-gratis-local) | Free AI runs locally |
